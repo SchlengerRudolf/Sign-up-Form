@@ -18,6 +18,7 @@
 */
 *, *::before, *::after {
   box-sizing: border-box;
+  font-family: intern, sans-serif;
 }
 *:not(dialog) {
   margin: 0;
@@ -42,9 +43,8 @@ input, button, textarea, select {
 p, h1, h2, h3, h4, h5, h6 {
   overflow-wrap: break-word;
 }
-p, legend, button{
+p{
   text-wrap: pretty;
-  font-family: intern, sans-serif;
 }
 h1, h2, h3, h4, h5, h6 {
   text-wrap: balance;
@@ -52,6 +52,7 @@ h1, h2, h3, h4, h5, h6 {
 #root, #__next {
   isolation: isolate;
 }
+
 
 #main-container {
     display: flex;
@@ -61,7 +62,7 @@ h1, h2, h3, h4, h5, h6 {
 
 #left-container {
     position: relative;
-    width: 60vw;
+    width: 50vw;
     height: 100vh;
 }
 
@@ -109,7 +110,7 @@ a {
     justify-content: center;
 }
 
-#text-container, #create-container {
+#text-container, #create-container, #form-input {
   margin-left: 2vw;
 }
 
@@ -117,13 +118,13 @@ a {
   margin-bottom: 6vh;
 }
 
-#sign-up-text {
+#sign-up-text, legend {
   font-size: 1.5rem;
   font-weight: 600;
 }
 
 #create-container {
-  margin-top: 3vh;
+  margin-top: 4vh;
 }
 
 #create-button {
@@ -143,4 +144,53 @@ a {
 
 #sign-up-form {
   background-color: #ffffff;
+}
+
+#form-container, input {
+  border: 1px solid #E5E7EB;
+}
+
+#form-container {
+  position: relative;
+  color: #1f2937;
+  border-style: none;
+  box-shadow: 0 4px 10px #00000030;
+  padding-left: 0;
+}
+
+legend {
+  position: absolute;
+  top: 15px;
+  left: 2vw;
+}
+
+label {
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+#form-input {
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  align-content: start;
+  max-height: 200px;
+  margin-top: 60px;
+}
+
+#form-input input, #form-input label {
+  width: 12vw;
+}
+
+#form-input input {
+  margin: 0 70px 18px 0;
+  border-radius: 4px;
+}
+
+.invalid-red:invalid {
+  border-color: #ff0000;
+}
+
+input:focus {
+  outline-color:  #0000ff;
 }
