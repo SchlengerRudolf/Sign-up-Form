@@ -42,7 +42,7 @@ input, button, textarea, select {
 p, h1, h2, h3, h4, h5, h6 {
   overflow-wrap: break-word;
 }
-p, legend{
+p, legend, button{
   text-wrap: pretty;
   font-family: intern, sans-serif;
 }
@@ -55,7 +55,7 @@ h1, h2, h3, h4, h5, h6 {
 
 #main-container {
     display: flex;
-    width: 60vw;
+    width: 70vw;
     justify-self: center;
 }
 
@@ -125,3 +125,18 @@ a {
 #create-container {
   margin-top: 3vh;
 }
+
+#create-button {
+  background-color: #596D48;
+  color: #ffffff;
+  border-style: none;
+  border-radius: 8px;
+  font-weight: bold;
+  padding: 12px 50px;
+  margin-bottom: 3vh;
+}
+
+#create-text a {
+  color: #596D48;
+}
+
