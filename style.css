@@ -103,7 +103,7 @@ a {
 }
 
 #right-container {
-    background-color: #ffffff;
+    background-color: #f9fafb;
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -138,5 +138,9 @@ a {
 
 #create-text a {
   color: #596D48;
+  text-decoration: none;
 }
 
+#sign-up-form {
+  background-color: #ffffff;
+}
