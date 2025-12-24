@@ -53,9 +53,13 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 #left-container {
-    display: flex;
     position: relative;
-    justify-content: center;
+    width: 60vw;
+    height: 100vh;
+}
+
+#background {
+  height: 100%;
 }
 
 #icon {
@@ -73,7 +77,7 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 #heading {
-    font-size: 5vh;
+    font-size: 4rem;
     font-family: Belligerent;
     color: #ffa500;
 }
@@ -81,7 +85,9 @@ h1, h2, h3, h4, h5, h6 {
 #credit {
     position: absolute;
     color: #ffffff;
+    font-size: 0.7rem;
     bottom: 0;
+    left: 30%;
 }
 
 a {
