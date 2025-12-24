@@ -1,9 +1,15 @@
 @font-face {
-    font-family: 'Belligerent';
-    src: url(./belligerent.woff2)
+    font-family: 'belligerent';
+    src: url(fonts/belligerent.woff)
     format("woff2"),
-    url(./belligerent.woff)
-    format("woff1");
+    url(fonts/belligerent.woff2)
+    format("woff");
+
+    font-family: "intern";
+    src: url(fonts/Inter_18pt-Regular.woff2)
+    format("woff2"),
+    url(fonts/Inter_18pt-Regular.woff)
+    format("woff");
 }
 
 /*
@@ -36,8 +42,9 @@ input, button, textarea, select {
 p, h1, h2, h3, h4, h5, h6 {
   overflow-wrap: break-word;
 }
-p {
+p, legend{
   text-wrap: pretty;
+  font-family: intern, sans-serif;
 }
 h1, h2, h3, h4, h5, h6 {
   text-wrap: balance;
@@ -78,7 +85,7 @@ h1, h2, h3, h4, h5, h6 {
 
 #heading {
     font-size: 4rem;
-    font-family: Belligerent;
+    font-family: belligerent;
     color: #ffa500;
 }
 
@@ -88,6 +95,7 @@ h1, h2, h3, h4, h5, h6 {
     font-size: 0.7rem;
     bottom: 0;
     left: 30%;
+    margin-bottom: 5px;
 }
 
 a {
@@ -96,4 +104,24 @@ a {
 
 #right-container {
     background-color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+#text-container, #create-container {
+  margin-left: 2vw;
+}
+
+#text-container {
+  margin-bottom: 6vh;
+}
+
+#sign-up-text {
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+#create-container {
+  margin-top: 3vh;
 }
